@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="lv"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>StarterPages - Uzņēmuma Plāns</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+              "surface-dark": "#192b33",
+              "border-dark": "#325567",
+              "text-muted-dark": "#92b7c9",
+              "text-light": "#ffffff",
+              "text-dark": "#e0e0e0"
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-background-dark/80 backdrop-blur-sm">
+<div class="mx-auto flex max-w-6xl items-center justify-between whitespace-nowrap border-b border-solid border-border-dark px-4 py-3 sm:px-6 lg:px-8">
+<div class="flex items-center gap-4 text-text-light">
+<div class="size-5 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"></path>
+</svg>
+</div>
+<h2 class="text-text-light text-lg font-bold leading-tight tracking-[-0.015em]">StarterPages</h2>
+</div>
+<div class="hidden items-center gap-8 md:flex">
+<a class="text-text-light text-sm font-medium leading-normal transition-colors hover:text-primary" href="index.html">Sākums</a>
+<a class="text-text-light text-sm font-medium leading-normal transition-colors hover:text-primary" href="pakalpojumi.html">Pakalpojumi</a>
+<a class="text-text-light text-sm font-medium leading-normal transition-colors hover:text-primary" href="cenas.html">Cenas</a>
+<a class="text-text-light text-sm font-medium leading-normal transition-colors hover:text-primary" href="par mums.html">Par Mums</a>
+<a class="text-text-light text-sm font-medium leading-normal transition-colors hover:text-primary" href="darbi.html">Blogs</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary h-10 px-4 text-text-light text-sm font-bold leading-normal tracking-[0.015em] transition-transform hover:scale-105">
+<span class="truncate">Sazināties</span>
+</button>
+</div>
+</header>
+<main class="flex-1">
+<div class="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
+<!-- HeroSection -->
+<section class="mb-24 text-center">
+<h1 class="text-text-light text-4xl font-black leading-tight tracking-[-0.033em] sm:text-5xl md:text-6xl">Uzņēmuma Plāns</h1>
+<h2 class="mx-auto mt-4 max-w-2xl text-text-dark text-lg font-normal leading-normal sm:text-xl">Visaptverošs digitālais risinājums, kas pielāgots stabiliem uzņēmumiem un korporācijām.</h2>
+<p class="mx-auto mt-8 max-w-3xl text-text-muted-dark text-base font-normal leading-normal">
+                    Šis plāns ir izstrādāts lieliem uzņēmumiem, kam nepieciešami pielāgoti risinājumi, neierobežotas iespējas un prioritārs atbalsts, lai sasniegtu ambiciozus digitālos mērķus.
+                </p>
+<button class="mt-8 flex mx-auto min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary h-12 px-5 text-text-light text-base font-bold leading-normal tracking-[0.015em] transition-transform hover:scale-105">
+<span class="truncate">Sazinieties par individuālu piedāvājumu</span>
+</button>
+</section>
+<!-- Feature Grid -->
+<section class="mb-24">
+<h2 class="text-text-light text-center text-3xl font-bold leading-tight tracking-[-0.015em] mb-12">Galvenās Iespējas</h2>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+<div class="flex flex-col gap-3 rounded-lg border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:shadow-lg hover:shadow-primary/10">
+<div class="text-primary"><span class="material-symbols-outlined !text-3xl">palette</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light text-lg font-bold leading-tight">Individuāls Dizains</h3>
+<p class="text-text-muted-dark text-sm font-normal leading-normal">Unikāls dizains, kas radīts tieši jūsu zīmolam un vajadzībām.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-lg border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:shadow-lg hover:shadow-primary/10">
+<div class="text-primary"><span class="material-symbols-outlined !text-3xl">layers</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light text-lg font-bold leading-tight">Neierobežots Lapu Skaits</h3>
+<p class="text-text-muted-dark text-sm font-normal leading-normal">Mājaslapas struktūra bez ierobežojumiem, kas aug kopā ar jūsu biznesu.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-lg border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:shadow-lg hover:shadow-primary/10">
+<div class="text-primary"><span class="material-symbols-outlined !text-3xl">support_agent</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light text-lg font-bold leading-tight">Premium Atbalsts 24/7</h3>
+<p class="text-text-muted-dark text-sm font-normal leading-normal">Prioritāra palīdzība jebkurā diennakts laikā, lai nodrošinātu nepārtrauktu darbību.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-lg border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:shadow-lg hover:shadow-primary/10">
+<div class="text-primary"><span class="material-symbols-outlined !text-3xl">supervisor_account</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light text-lg font-bold leading-tight">Veltīts Projektu Vadītājs</h3>
+<p class="text-text-muted-dark text-sm font-normal leading-normal">Personīgs kontakts, kas nodrošina efektīvu projekta gaitu un komunikāciju.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-lg border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:shadow-lg hover:shadow-primary/10">
+<div class="text-primary"><span class="material-symbols-outlined !text-3xl">trending_up</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light text-lg font-bold leading-tight">Progresīva SEO Stratēģija</h3>
+<p class="text-text-muted-dark text-sm font-normal leading-normal">Padziļināta optimizācija, lai sasniegtu augstākās pozīcijas meklētājprogrammās.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-lg border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:shadow-lg hover:shadow-primary/10">
+<div class="text-primary"><span class="material-symbols-outlined !text-3xl">smart_toy</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light text-lg font-bold leading-tight">Pielāgoti Čatboti</h3>
+<p class="text-text-muted-dark text-sm font-normal leading-normal">Inteliģenti risinājumi klientu apkalpošanas automatizācijai un datu analīzei.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Visualization -->
+<section class="mb-24">
+<h2 class="text-text-light text-center text-3xl font-bold leading-tight tracking-[-0.015em] mb-12">Mūsu Sadarbības Process</h2>
+<div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+<div class="flex flex-col items-center text-center">
+<div class="mb-4 flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary bg-primary/20 text-primary text-2xl font-bold">1</div>
+<h3 class="text-text-light text-lg font-bold">Konsultācija</h3>
+<p class="text-text-muted-dark text-sm">Izprotam jūsu mērķus un vajadzības, lai izstrādātu stratēģiju.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="mb-4 flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary bg-primary/20 text-primary text-2xl font-bold">2</div>
+<h3 class="text-text-light text-lg font-bold">Izstrāde un Dizains</h3>
+<p class="text-text-muted-dark text-sm">Veidojam unikālu dizainu un programmējam pielāgotus risinājumus.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="mb-4 flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary bg-primary/20 text-primary text-2xl font-bold">3</div>
+<h3 class="text-text-light text-lg font-bold">Palaišana un Atbalsts</h3>
+<p class="text-text-muted-dark text-sm">Publicējam projektu un nodrošinām nepārtrauktu tehnisko atbalstu.</p>
+</div>
+</div>
+</section>
+<!-- Testimonial Section -->
+<section class="mb-24 rounded-xl border border-border-dark bg-surface-dark p-8 md:p-12 text-center">
+<div class="mx-auto w-16 h-16 mb-6 rounded-full bg-center bg-no-repeat aspect-square bg-cover" data-alt="Client's portrait photo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6q3bMQEwc-s122rlaezhoCR-m0TUxvERgQ6Hv7xg0yJVESxs2jwqPx8ByGRBdhc2O-hNP8DaTi1LWXFyI_52E3gq90GmA2awaXNz79fUdV761YFBM2KKxJV0xwi9b765cmXT3yUDhD1Cet1-BpWoJxZpmKBYKEIratB6Xq6vHIDqw02irXkioQ-ayjX3Fk73qUkLhy_X3FCfZnFOeAlfL9NoFXnyi3qZpDn9Cc6jbviZ0X3MmRCrKJ-shvXc4sIltmRcBEEPHARo");'></div>
+<blockquote class="max-w-3xl mx-auto">
+<p class="text-text-dark text-lg italic leading-relaxed">"StarterPages.lv komanda pārsniedza visas mūsu cerības. Viņu izstrādātais individuālais risinājums ir būtiski uzlabojis mūsu digitālo klātbūtni un optimizējis klientu apkalpošanas procesus. Augstākā līmeņa profesionalitāte un atbalsts!"</p>
+<footer class="mt-6">
+<cite class="text-text-light font-bold not-italic">Anna Bērziņa,</cite>
+<span class="text-text-muted-dark text-sm"> Mārketinga vadītāja, "Lielais Uzņēmums" SIA</span>
+</footer>
+</blockquote>
+</section>
+<!-- Contact Form -->
+<section>
+<div class="rounded-lg bg-surface-dark border border-border-dark px-6 py-10 sm:px-10 lg:px-16">
+<div class="text-center">
+<h2 class="text-3xl font-bold tracking-tight text-text-light sm:text-4xl">Pieprasīt Konsultāciju</h2>
+<p class="mt-4 text-lg leading-8 text-text-muted-dark">Aizpildiet formu, un mūsu komanda sazināsies ar jums, lai apspriestu jūsu uzņēmuma vajadzības.</p>
+</div>
+<form class="mx-auto mt-10 max-w-xl">
+<div class="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
+<div>
+<label class="block text-sm font-semibold leading-6 text-text-dark" for="first-name">Vārds</label>
+<div class="mt-2.5">
+<input autocomplete="given-name" class="block w-full rounded-md border-0 bg-white/5 px-3.5 py-2 text-text-light shadow-sm ring-1 ring-inset ring-white/10 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="first-name" name="first-name" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold leading-6 text-text-dark" for="last-name">Uzvārds</label>
+<div class="mt-2.5">
+<input autocomplete="family-name" class="block w-full rounded-md border-0 bg-white/5 px-3.5 py-2 text-text-light shadow-sm ring-1 ring-inset ring-white/10 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="last-name" name="last-name" type="text"/>
+</div>
+</div>
+<div class="sm:col-span-2">
+<label class="block text-sm font-semibold leading-6 text-text-dark" for="company">Uzņēmums</label>
+<div class="mt-2.5">
+<input autocomplete="organization" class="block w-full rounded-md border-0 bg-white/5 px-3.5 py-2 text-text-light shadow-sm ring-1 ring-inset ring-white/10 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="company" name="company" type="text"/>
+</div>
+</div>
+<div class="sm:col-span-2">
+<label class="block text-sm font-semibold leading-6 text-text-dark" for="email">E-pasts</label>
+<div class="mt-2.5">
+<input autocomplete="email" class="block w-full rounded-md border-0 bg-white/5 px-3.5 py-2 text-text-light shadow-sm ring-1 ring-inset ring-white/10 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="email" name="email" type="email"/>
+</div>
+</div>
+<div class="sm:col-span-2">
+<label class="block text-sm font-semibold leading-6 text-text-dark" for="message">Ziņa</label>
+<div class="mt-2.5">
+<textarea class="block w-full rounded-md border-0 bg-white/5 px-3.5 py-2 text-text-light shadow-sm ring-1 ring-inset ring-white/10 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="message" name="message" rows="4"></textarea>
+</div>
+</div>
+</div>
+<div class="mt-10">
+<button class="block w-full rounded-lg bg-primary px-3.5 py-2.5 text-center text-sm font-bold text-text-light shadow-sm transition-transform hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" type="submit">Nosūtīt pieprasījumu</button>
+</div>
+</form>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="lv"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tīmekļa Vietņu Izstrāde - StarterPages</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-8 md:px-20 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-4 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-white">
+<div class="size-5">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">StarterPages</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" href="index.html">Sākums</a>
+<a class="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" href="pakalpojumi.html">Pakalpojumi</a>
+<a class="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" href="darbi.html">Portfolio</a>
+<a class="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" href="par mums.html">Par Mums</a>
+<a class="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" href="kontakti.html">Kontakti</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 text-white text-sm font-bold leading-normal tracking-[0.015em] transition-colors">
+<span class="truncate">Sākt Projektu</span>
+</button>
+</div>
+<div class="md:hidden">
+<button class="text-white">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<!-- HeroSection -->
+<div class="w-full @container">
+<div class="flex flex-col gap-6 px-4 py-16 text-center items-center @[480px]:gap-8">
+<div class="flex flex-col gap-6 @[480px]:gap-8 items-center">
+<div class="flex flex-col gap-2 text-center">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                        Profesionāla Tīmekļa Vietņu Izstrāde
+                                    </h1>
+<h2 class="text-white/70 text-base font-normal leading-normal @[480px]:text-lg max-w-2xl mx-auto">
+                                        Mēs veidojam modernas, ātras un drošas mājaslapas, kas palīdz sasniegt jūsu biznesa mērķus un pārvērst apmeklētājus par klientiem.
+                                    </h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary hover:bg-primary/90 text-white text-base font-bold leading-normal tracking-[0.015em] transition-colors">
+<span class="truncate">Saņemt piedāvājumu</span>
+</button>
+</div>
+<div class="w-full max-w-4xl bg-center bg-no-repeat aspect-video bg-cover rounded-xl mt-8" data-alt="Abstract image of computer code on a screen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAE6a7EZ99vHS7B94RWOQbculDw6xsbZbscsUgMAo4KFhjS_k99Ucd45ZugONj23Zwu7Yavf6rPvUzAOVLdhu-NxVwYcIkfh5HcULFhpiC_CnGUEQsbkct4VlGHXLaVhGe6_LyiSyrYIjQqEb0p-l1tYzT6drpdaWawI68sw6IS8dZso-T_kjYiKzE_M0ubMCp2Tzf9kuGuOBvswK86CUY0DH0QKMIWcwuSr0oDfcP6uI5gmjiB5tajZm0kPqeX1NrLYEWCDG9NO3A");'></div>
+</div>
+</div>
+<!-- FeatureSection -->
+<div class="flex flex-col gap-10 px-4 py-10 @container">
+<div class="flex flex-col gap-4 text-center">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] @[480px]:text-4xl">Kāpēc izvēlēties mūs?</h2>
+<p class="text-white/70 text-base font-normal leading-normal max-w-2xl mx-auto">
+                                Mēs koncentrējamies uz rezultātiem, nodrošinot ne tikai vizuāli pievilcīgu dizainu, bet arī tehniski nevainojamu izpildījumu, kas veicina jūsu biznesa izaugsmi.
+                            </p>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-4 p-0">
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-white/5 p-5 flex-col">
+<span class="material-symbols-outlined text-primary text-4xl">speed</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-lg font-bold leading-tight">Ātrums</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">
+                                        Optimizējam katru lapas elementu, lai nodrošinātu zibensātru ielādi un labāku lietotāju pieredzi.
+                                    </p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-white/5 p-5 flex-col">
+<span class="material-symbols-outlined text-primary text-4xl">shield</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-lg font-bold leading-tight">Drošība</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">Ieviešam jaunākos drošības standartus, lai aizsargātu jūsu vietni un datus no apdraudējumiem.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-white/5 p-5 flex-col">
+<span class="material-symbols-outlined text-primary text-4xl">palette</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-lg font-bold leading-tight">Profesionāls tēls</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">Izstrādājam unikālu dizainu, kas atspoguļo jūsu zīmola identitāti un rada uzticamu iespaidu.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-white/5 p-5 flex-col">
+<span class="material-symbols-outlined text-primary text-4xl">trending_up</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-lg font-bold leading-tight">Vairāk Pārdošanas</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">
+                                        Veidojam pārdošanai orientētas vietnes ar skaidriem aicinājumiem uz darbību, lai palielinātu konversijas.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Process Section -->
+<div class="px-4 py-16">
+<h2 class="text-white text-center text-3xl font-bold leading-tight tracking-[-0.015em] mb-12">Mūsu Izstrādes Process</h2>
+<div class="relative flex flex-col md:flex-row justify-between gap-8 md:gap-0">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-0.5 h-full bg-white/10 hidden md:block"></div>
+<div class="absolute top-1/2 left-4 -translate-y-1/2 h-full w-0.5 bg-white/10 md:hidden"></div>
+<div class="flex md:flex-col items-center gap-4 w-full md:w-1/4 relative px-8 md:px-0">
+<div class="flex-shrink-0 bg-primary/20 text-primary rounded-full size-12 flex items-center justify-center border-2 border-primary z-10">
+<span class="font-bold text-lg">1</span>
+</div>
+<div class="md:text-center">
+<h3 class="text-white font-bold text-lg">Atklāšana</h3>
+<p class="text-white/60 text-sm">Iepazīstamies ar jūsu biznesu, mērķiem un prasībām.</p>
+</div>
+</div>
+<div class="flex md:flex-col items-center gap-4 w-full md:w-1/4 relative px-8 md:px-0">
+<div class="flex-shrink-0 bg-primary/20 text-primary rounded-full size-12 flex items-center justify-center border-2 border-primary z-10">
+<span class="font-bold text-lg">2</span>
+</div>
+<div class="md:text-center">
+<h3 class="text-white font-bold text-lg">Dizains</h3>
+<p class="text-white/60 text-sm">Izstrādājam vizuālo prototipu un lietotāja saskarni (UI/UX).</p>
+</div>
+</div>
+<div class="flex md:flex-col items-center gap-4 w-full md:w-1/4 relative px-8 md:px-0">
+<div class="flex-shrink-0 bg-primary/20 text-primary rounded-full size-12 flex items-center justify-center border-2 border-primary z-10">
+<span class="font-bold text-lg">3</span>
+</div>
+<div class="md:text-center">
+<h3 class="text-white font-bold text-lg">Izstrāde</h3>
+<p class="text-white/60 text-sm">Pārvēršam dizainu funkcionālā un responsīvā mājaslapā.</p>
+</div>
+</div>
+<div class="flex md:flex-col items-center gap-4 w-full md:w-1/4 relative px-8 md:px-0">
+<div class="flex-shrink-0 bg-primary/20 text-primary rounded-full size-12 flex items-center justify-center border-2 border-primary z-10">
+<span class="font-bold text-lg">4</span>
+</div>
+<div class="md:text-center">
+<h3 class="text-white font-bold text-lg">Palaišana</h3>
+<p class="text-white/60 text-sm">Publicējam vietni un nodrošinām pēcpalaišanas atbalstu.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Portfolio Section -->
+<div class="px-4 py-16">
+<h2 class="text-white text-center text-3xl font-bold leading-tight tracking-[-0.015em] mb-12">Mūsu darbi</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group flex flex-col gap-4">
+<div class="aspect-[4/3] w-full rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Screenshot of a modern e-commerce website for a clothing brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt6wLouQBkgW4uUAdaDs3jsai0oQM6sDEf22HIBfbLqKCITKokk8g_s819kq6nGGSvMy2Bm00d-5itzqaIBWzynT7QWeOBPrBoFHj1uQFWX9LqKo42ftB0QKdEOI7PoNPupnui4EcdSd5TOoZKAsxr2HMeaOR7VGrSyo0ckkSzTKH39WQDY2oDkryOxjKbpwJj4DJT7QrLPeao1qimAWxdGpnJQ6-xn6BW0ZmCxVVxk6yOimMl7hbN4cpGGsP6aTp00chrpRk1WEM"/>
+</div>
+<div>
+<h3 class="text-white text-xl font-bold">E-komercijas veikals "Moda"</h3>
+<p class="text-white/60 text-sm">Pilnībā pielāgots Shopify veikals, kas palielināja pārdošanas apjomus par 40%.</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4">
+<div class="aspect-[4/3] w-full rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Screenshot of a corporate website for a financial consulting firm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLCa7nzP8fwr15mcGPrH4Y7CAnjtr7thO7KHx5x4LW_PAquhqFGlVDBgBHTqPqWtuj0U2BcxyrTQkq102uthE9uM8_eMd0Eisq4CxKBqHK3kRHbUffhrIcLz60Jc7gjL9c9imS-ir48RQI_65rxoAx13KMESM8_Rrm2ucfx4CoObWbC1Vte1A9wZDm0aQV2NLPhOCqi7MloO7tI-JHXd0VzrnGv4BqF7qf7hHWTgfLtPUwgz2A7lnM5r46ly6L17HomvYm18Buw6U"/>
+</div>
+<div>
+<h3 class="text-white text-xl font-bold">Korporatīvā vietne "FinPro"</h3>
+<p class="text-white/60 text-sm">Moderna un profesionāla WordPress vietne finanšu konsultāciju uzņēmumam.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Tech Stack Section -->
+<div class="px-4 py-16">
+<h2 class="text-white text-center text-3xl font-bold leading-tight tracking-[-0.015em] mb-12">Tehnoloģijas, kuras izmantojam</h2>
+<div class="flex flex-wrap justify-center items-center gap-x-8 gap-y-6">
+<img class="h-12 w-12 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all" data-alt="React logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_vgGBZipsaPrWIQ2nRVKUvJuN59spHg8-ExnQRjtUNSEMAE0zy_3QTBaebO-G45fhSvnGvGNpbUPU3TeChXsID8duLubZUw4P7gnvOKqf9lVEYg14Uri511OYe4G7YTNbQYwJKX03PD8hg8apV1_Z0tMPznRTTyMghbtf5Lr6g2tTaiF8c7Z9zo8mLiHX5iZKH4tIniICB3jsYYnIzFcKjBlN2R7qM2SMiIlmETroTKzJVi2Yde2_JM7lDr4q2vkVUFxWRVF-cng"/>
+<img class="h-12 w-auto grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all invert" data-alt="Next.js logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzZEpWloXI-apuI-bSIHRZNwzsnAtPg6QRlIB06w53fqu660oxviUND4dlHCy7Pkkrt33BlvtK-6pHfMZQB8nG7Z3Rc8B91L0DsFsLaR0mPtQSOBI26TJhp9UierRNclCxgdy9EI1qFpGO_p9kCxac0pBfEyRHb6BXQL12OJ_Dy0zUsnt_ufdV82QLGjJxxsT5Y-obSwDd6_qe3SMc2eE-Zh9s0QdyCRJv2c5VhrV9rQDGJUNI-c4ndBemMPk446QRquYvgdfO5Dw"/>
+<img class="h-12 w-12 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all" data-alt="WordPress logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRk6OjiAxwGGQa6ScZwBsNZYs-JsrBeM76Z1ddIgQgskQx2PdXFMGKB5vyrB428x4X1TWJif40bYoR_pQCK655gGAIyBXJrNMuHMEiw2zAra_3rtS7fPenEW-JgJXgcePwifI6lb0ttfVb7DtX767hclyouhEqAe53utKy-JCKvRRuqousL0pofWpZoK4rdHU9aeVtRkrvThVYa145cWolGG7NbpyRsWayMJ6sJkUaFSJjAr9pHKaHZN3KHeoVTODeutM4SS-bkhE"/>
+<img class="h-12 w-12 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all" data-alt="Shopify logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb8ZTTKAoFCsJ2BiRIngdcM0A7mkcxTWX0-AOTIkjUN_9PSY1dSVn0wVtN7K-CysvpQ4zjZpIMen5xVoTyVHiDXaJZl-zWK9Ve3VZEE5O6l3_A7jzJRHeDMTPe4P5EY3fM8nxpgXS25Sxv6kH9eX_9dWXnwdCS89neyZvbZZPdd6VrAXHsZdVlNrFqyMBy7L-NQNcP8D2d-_UOZ_y3LbtV75PMEKEAyLkBY5l38k4p6mEy_czZOiT7lfI3R6u7La9l4UBiLfT1isE"/>
+<img class="h-12 w-12 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all" data-alt="Figma logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0l9fRgsbE_ynwHA9eVD0-jqAf1yJI2_4gsGyVN6PK6jOIRElPwu9FRQ1U3RThPHZWVzlA6BJyvFmr-_qcXkefCjNXEFWbl7hVDqOiyKnluqKtSTGZ4_vMIfBFwkfn8ub59jCOBX_RFqhZYf8fWr629w80me-lnbj3YZHsR2w3exEgX0v7WaJDLJapueh2rFdovNFOP3fuPf1LnzdaP-FFciPibfSkd6y0dWkAosdO6fPxEafjJS1CRVsjwQW4cDK7AiYC8vlBj1w"/>
+<img class="h-12 w-12 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all" data-alt="Tailwind CSS logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhXCyvPSofjlLeQumYDGTg1EcpG_oOSlmj7BYgUP6CSw-l-U8RPHErUd_EoFPdnvFFQbYaE6kvh83l45iR9Yii1vhncBCwafeKpsnhy_VLrvc6Ayx3VE2cuY5hUuIoOnh91P4UpmVJW9pDruGy6egH_gap7Qnm4tDTKNC4XuTJffiK_T8Tx8sY2dsxjsmozB57e-Jv5ah32CRqQy_uiFMJ1pbe6ETWAauQzumd_Knn9JxCxWbIDDwzML7HsxA69MsZmoslVx7Psrk"/>
+</div>
+</div>
+<!-- FAQ Section -->
+<div class="px-4 py-16">
+<h2 class="text-white text-center text-3xl font-bold leading-tight tracking-[-0.015em] mb-12">Biežāk Uzdotie Jautājumi</h2>
+<div class="max-w-3xl mx-auto flex flex-col gap-4">
+<details class="group bg-white/5 rounded-lg border border-white/10 p-4 cursor-pointer">
+<summary class="flex justify-between items-center text-white font-medium list-none">
+                                    Cik ilgā laikā tiek izstrādāta mājaslapa?
+                                    <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-white/60 mt-4 text-sm">
+                                    Vienkāršas informatīvas vietnes izstrāde parasti aizņem 2-4 nedēļas, savukārt sarežģītāki projekti, piemēram, interneta veikali, var aizņemt 1-3 mēnešus. Termiņš ir atkarīgs no projekta sarežģītības un funkcionalitātes.
+                                </p>
+</details>
+<details class="group bg-white/5 rounded-lg border border-white/10 p-4 cursor-pointer">
+<summary class="flex justify-between items-center text-white font-medium list-none">
+                                    Kādas ir mājaslapas izstrādes izmaksas?
+                                    <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-white/60 mt-4 text-sm">
+                                    Izmaksas ir atkarīgas no daudziem faktoriem - dizaina sarežģītības, nepieciešamajām funkcijām un satura apjoma. Mēs piedāvājam bezmaksas konsultāciju, lai izprastu jūsu vajadzības un sagatavotu individuālu cenu piedāvājumu.
+                                </p>
+</details>
+<details class="group bg-white/5 rounded-lg border border-white/10 p-4 cursor-pointer">
+<summary class="flex justify-between items-center text-white font-medium list-none">
+                                    Vai jūs nodrošināt atbalstu pēc lapas palaišanas?
+                                    <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-white/60 mt-4 text-sm">
+                                    Jā, mēs piedāvājam dažādus uzturēšanas un atbalsta plānus, kas ietver regulārus atjauninājumus, drošības pārbaudes un tehnisko palīdzību, lai jūsu vietne vienmēr darbotos nevainojami.
+                                </p>
+</details>
+</div>
+</div>
+<!-- CTA Section -->
+<div class="bg-primary/20 rounded-xl px-8 py-12 my-16 text-center">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Gatavs stiprināt savu klātbūtni tiešsaistē?</h2>
+<p class="text-white/70 max-w-xl mx-auto mt-4 mb-8">Sazinieties ar mums, lai saņemtu bezmaksas konsultāciju un uzzinātu, kā mēs varam palīdzēt jūsu biznesam augt ar jaunu, efektīvu mājaslapu.</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary hover:bg-primary/90 text-white text-base font-bold leading-normal tracking-[0.015em] mx-auto transition-colors">
+<span class="truncate">Sākt Projektu Tagad</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

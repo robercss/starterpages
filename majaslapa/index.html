@@ -1,0 +1,264 @@
+<<!DOCTYPE html>
+<html class="dark" lang="lv"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Manrope"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<title>StarterPages.lv</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .group:hover .group-hover\:block {
+        display: block;
+      }
+    </style>
+</head>
+<body class="bg-background-dark font-display text-slate-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-slate-800/80 px-10 py-4">
+<div class="flex items-center gap-3 text-white">
+<div class="text-primary">
+<svg fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+<path d="M2 17l10 5 10-5"></path>
+<path d="M2 12l10 5 10-5"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">StarterPages.lv</h2>
+</div>
+<div class="flex flex-1 justify-end gap-6">
+<nav class="hidden items-center gap-1 md:flex">
+<a class="rounded-md px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-primary" href="index.html">Sākumlapa</a>
+<div class="group relative">
+<button class="flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-primary">
+<span>Pakalpojumi</span>
+<span class="material-symbols-outlined !text-base transition-transform duration-200 group-hover:rotate-180">expand_more</span>
+</button>
+<div class="absolute z-10 hidden w-64 rounded-md border border-slate-800 bg-slate-900 py-1 shadow-lg group-hover:block">
+<a class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-primary" href="timeklis.html">Tīmekļa Vietņu Izstrāde</a>
+<a class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-primary" href="socialie.html">Sociālo Tīklu Vadība</a>
+<a class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-primary" href="terzesana.html">Tērzēšanas Roboti</a>
+</div>
+</div>
+<div class="group relative">
+<button class="flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-primary">
+<span>Portfolio</span>
+<span class="material-symbols-outlined !text-base transition-transform duration-200 group-hover:rotate-180">expand_more</span>
+</button>
+<div class="absolute z-10 hidden w-64 rounded-md border border-slate-800 bg-slate-900 py-1 shadow-lg group-hover:block">
+<a class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-primary" href="paraugs1.html">Portfolio Projekta Detaļas</a>
+<a class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-primary" href="paraugs2.html">Portfolio Projekta Detaļas</a>
+</div>
+</div>
+<div class="group relative">
+<button class="flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-primary">
+<span>Cenas</span>
+<span class="material-symbols-outlined !text-base transition-transform duration-200 group-hover:rotate-180">expand_more</span>
+</button>
+<div class="absolute z-10 hidden w-64 rounded-md border border-slate-800 bg-slate-900 py-1 shadow-lg group-hover:block">
+<a class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-primary" href="cenuedt1.html">Cenu Plāna Detaļas</a>
+<a class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-primary" href="cenudet2.html">Cenu Plāna Detaļas</a>
+<a class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-primary" href="cenudet3.html">Cenu Plāna Detaļas</a>
+</div>
+</div>
+</div>
+<a class="rounded-md px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-primary" href="atsauksmes.html">Atsauksmes no Klientiem</a>
+</nav>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold shadow-md transition-all hover:bg-primary/90 hover:ring-2 hover:ring-primary/50">
+<span class="truncate">Saņemt Cenu</span>
+</button>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10 px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex w-full max-w-6xl flex-col gap-12">
+<div class="relative flex min-h-[480px] flex-col items-start justify-end gap-6 rounded-xl bg-cover bg-center p-8 text-white" style='background-image: linear-gradient(rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.8) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCl4iOXfTHy6X0RX-7HbnXJt6MWmpG8PHLclrW6Z6ZzOBJZNVtcKzwhSRJsQWU0ipuU4cE7_NLWgyGnFCUyjLW8o_7GiRzFtZAngQibDqtVWOyafcbW1F4ZwdjX8NiDaHzBFl0rDj2LZ_lW4316bFEemnE6gaXF7vcKy0X0g7kRaGZBzwinaspRB-eAs-mG6EpX9X6OLhjQOuRI6dcKLGh7DCyuhDy0JOvCCQXIc88Cy9qHB9PZBUvpSvnoLxT1cMZkCIAU6dTgvfI");'>
+<div class="flex flex-col gap-4">
+<h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Sāciet Savu Biznesu ar Ekspertu Digitālajiem Risinājumiem</h1>
+<p class="max-w-3xl text-base text-slate-200 sm:text-lg">
+                    Mēs specializējamies pielāgotu vietņu izstrādē, sociālo mediju pārvaldībā un inteliģentu tērzēšanas robotu ieviešanā, lai palīdzētu jūsu biznesam plaukt digitālajā laikmetā.
+                  </p>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold shadow-lg transition-all hover:bg-primary/90 hover:scale-105">
+<span class="truncate">Sākt Tagad</span>
+</button>
+</div>
+<section class="flex flex-col gap-8">
+<div class="flex flex-col gap-4 text-center">
+<h2 class="text-3xl font-bold text-white">Mūsu Pamatpakalpojumi</h2>
+<p class="text-slate-400">Mēs piedāvājam virkni pakalpojumu, kas paredzēti jūsu tiešsaistes klātbūtnes uzlabošanai un biznesa izaugsmes veicināšanai.</p>
+</div>
+<div class="grid gap-6 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-3">
+<div class="flex flex-col gap-4 rounded-xl border border-slate-800 bg-slate-900 p-6">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> language </span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-white">Mājaslapu Izstrāde</h3>
+<p class="text-sm text-slate-400">Pielāgots mājaslapu dizains un izstrāde, kas pielāgota jūsu zīmolam un biznesa mērķiem.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-slate-800 bg-slate-900 p-6">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> groups </span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-white">Sociālo Mediju Pārvaldība</h3>
+<p class="text-sm text-slate-400">Stratēģiska sociālo mediju pārvaldība, lai piesaistītu jūsu auditoriju un veidotu jūsu zīmolu.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-slate-800 bg-slate-900 p-6">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> smart_toy </span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-white">Tērzēšanas Roboti</h3>
+<p class="text-sm text-slate-400">Inteliģenti tērzēšanas robotu risinājumi, lai automatizētu klientu mijiedarbību un uzlabotu apkalpošanu.</p>
+</div>
+</div>
+</div>
+<div class="flex justify-center">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold shadow-md transition-all hover:bg-primary/90 hover:scale-105">
+<span class="truncate">Izpētīt Visus Pakalpojumus</span>
+</button>
+</div>
+</section>
+<section class="flex flex-col gap-8 py-12">
+<div class="flex flex-col gap-4 text-center">
+<h2 class="text-3xl font-bold text-white">Ko Saka Mūsu Klienti</h2>
+<p class="text-slate-400">Mēs lepojamies ar pozitīvajām atsauksmēm no mūsu laimīgajiem klientiem.</p>
+</div>
+<div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+<div class="flex flex-col gap-6 rounded-xl border border-slate-800 bg-slate-900 p-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+</div>
+<p class="text-slate-400">"StarterPages.lv pārveidoja mūsu tiešsaistes klātbūtni. Viņu komanda ir profesionāla, radoša un piegādāja mājaslapu, kas pārspēja mūsu cerības. Mūsu datplūsma ir palielinājusies par 200%!"</p>
+<div class="flex items-center gap-4">
+<img alt="Client Logo" class="h-12 w-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkkxPstaTLKu_LcW_VA0JjQCYRrNKme-sC0XLTMwGxqsOmqu42PfVJHlNBlJKzDOpynIoshn6vPkXfTSJ97hV1ItY1ME1aXsm1HiZXL7grw0bsMVRRBlRUWzDp_d1qt0kcWv_ST505sHbAheruGUOHHH85BTZlM50qbp8O6e6c_d-80lWVi6znfmSE7GZhHBVaLLiDY9CplyWgfSZpu-4D9g-k-VL3w9UG6FuR06MD0-Z8fr8GnSLvc6hXel8EvHU-ViEBGMgesrs"/>
+<div class="flex flex-col">
+<p class="font-semibold text-white">Sāra Jansone</p>
+<p class="text-sm text-slate-400">Izpilddirektore, Innovate Co.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-6 rounded-xl border border-slate-800 bg-slate-900 p-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+</div>
+<p class="text-slate-400">"Sociālo mediju pārvaldības pakalpojums mums ir bijis izšķirošs. Mēs esam redzējuši milzīgu iesaistes un zīmola atpazīstamības pieaugumu. Ļoti iesakām!"</p>
+<div class="flex items-center gap-4">
+<img alt="Client Logo" class="h-12 w-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLZBEnoZjYR-M8WtGqpsyWb3-1_xHyoRgzev_tlDXkjCJ0yuEIR-d08DBallHCFPFMy_CPoUByauFPIleU6yEeOSmoY2T99DlMnfs7hyOLjimAPlgnYSD5dmp9E2-hcmuPAhYOI4YhAuEsJC17Bm9Wshwaucz3xzES9zYzxxO_2OoHU-fwb168QR5N_qP9CI41Uw75YA9X6JYHb5KSKtMrlfh2_GzLWkIOb0fjyTScI6dg-Kc2iVh5tU2CoAsxXMj7LaNsOx1Qnfo"/>
+<div class="flex flex-col">
+<p class="font-semibold text-white">Māris Tompsons</p>
+<p class="text-sm text-slate-400">Dibinātājs, TechGadgets</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-8">
+<div class="flex flex-col gap-4 text-center">
+<h2 class="text-3xl font-bold text-white">Kāpēc Izvēlēties Mūs?</h2>
+<p class="text-slate-400">Jūsu partneris digitālajos panākumos. Mēs esam apņēmušies sniegt izcilus rezultātus.</p>
+</div>
+<div class="grid gap-6 sm:grid-cols-1 md:grid-cols-3">
+<div class="flex flex-col gap-4 rounded-xl border border-slate-800 bg-slate-900 p-6 text-center items-center">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> people </span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-white">Pieredzējusi Komanda</h3>
+<p class="text-sm text-slate-400">Mūsu prasmīgo profesionāļu komanda katram projektam piesaista gadu pieredzi un zināšanas.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-slate-800 bg-slate-900 p-6 text-center items-center">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> schedule </span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-white">Efektīvi Procesi</h3>
+<p class="text-sm text-slate-400">Mēs izmantojam racionalizētus procesus, lai nodrošinātu savlaicīgu piegādi un efektīvu projektu vadību.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-slate-800 bg-slate-900 p-6 text-center items-center">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> paid </span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold text-white">Izdevīgi Risinājumi</h3>
+<p class="text-sm text-slate-400">Mēs piedāvājam konkurētspējīgas cenas un pielāgotus risinājumus, kas atbilst jūsu budžetam un maksimizē vērtību.</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="bg-slate-900 border-t border-slate-800">
+<div class="mx-auto max-w-6xl py-12 px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<h3 class="text-lg font-bold text-white">Esiet Informēti</h3>
+<p class="text-slate-400">Abonējiet mūsu jaunumus, lai saņemtu jaunākās ziņas un atjauninājumus.</p>
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="flex-grow rounded-lg border border-slate-700 bg-slate-800 px-4 py-2 text-white placeholder-slate-500 focus:border-primary focus:ring-primary" placeholder="Ievadiet savu e-pastu" type="email"/>
+<button class="flex items-center justify-center rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold shadow-md transition-all hover:bg-primary/90 hover:ring-2 hover:ring-primary/50" type="submit">
+              Abonēt
+            </button>
+</form>
+</div>
+<div class="flex flex-col items-center md:items-end gap-6">
+<div class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4">
+<a class="text-sm text-slate-400 hover:text-primary transition-colors" href="#">Pakalpojumi</a>
+<a class="text-sm text-slate-400 hover:text-primary transition-colors" href="#">Piemēri</a>
+<a class="text-sm text-slate-400 hover:text-primary transition-colors" href="#">Cenas</a>
+<a class="text-sm text-slate-400 hover:text-primary transition-colors" href="#">Par Mums</a>
+<a class="text-sm text-slate-400 hover:text-primary transition-colors" href="#">Sazināties ar Mums</a>
+</div>
+<div class="flex justify-center space-x-6">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.46,6.54a8.29,8.29,0,0,1-2.36.64,4.13,4.13,0,0,0,1.8-2.27,8.21,8.21,0,0,1-2.61,1,4.1,4.1,0,0,0-7,3.74,11.64,11.64,0,0,1-8.45-4.29,4.1,4.1,0,0,0,1.27,5.47,4.09,4.09,0,0,1-1.86-.51v.05a4.1,4.1,0,0,0,3.3,4,4.1,4.1,0,0,1-1.85.07,4.1,4.1,0,0,0,3.83,2.85A8.23,8.23,0,0,1,2,18.06a11.62,11.62,0,0,0,6.29,1.84C16.85,19.9,20.5,13.6,20.5,8.23c0-.21,0-.42,0-.63A8.34,8.34,0,0,0,22.46,6.54Z"></path></svg>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c-4.045 0-4.542.017-6.138.09-1.595.072-2.686.34-3.64.743-.98.41-1.782 1.04-2.59 1.848-.807.808-1.438 1.61-1.848 2.59-.404.954-.67 2.045-.743 3.64C2.017 7.773 2 8.27 2 12.315s.017 4.542.09 6.138c.072 1.595.34 2.686.743 3.64.41.98 1.04 1.782 1.848 2.59.808.807 1.61 1.438 2.59 1.848.954.404 2.045.67 3.64.743 1.596.072 2.093.09 6.138.09s4.542-.017 6.138-.09c1.595-.072 2.686-.34 3.64-.743.98-.41 1.782-1.04 2.59-1.848.807-.808 1.438-1.61 1.848-2.59.404-.954-.67-2.045-.743-3.64.072-1.596.09-2.093.09-6.138s-.017-4.542-.09-6.138c-.072-1.595-.34-2.686-.743-3.64-.41-.98-1.04-1.782-1.848-2.59-.808-.807-1.61-1.438-2.59-1.848-.954-.404-2.045-.67-3.64-.743C16.857 2.017 16.36 2 12.315 2zM8.35 12.315a3.965 3.965 0 117.93 0 3.965 3.965 0 01-7.93 0zm11.235-5.32a1.49 1.49 0 10-2.98 0 1.49 1.49 0 002.98 0z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-8 border-t border-slate-800 pt-8 text-center text-sm text-slate-400">
+<p>© 2024 StarterPages.lv. Visas tiesības aizsargātas.</p>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

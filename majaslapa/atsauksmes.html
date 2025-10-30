@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="lv"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Atsauksmes no Klientiem - StarterPages</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-4 md:px-10 py-3">
+<div class="flex items-center gap-4 text-white">
+<div class="text-primary w-6 h-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">StarterPages</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white/80 hover:text-white transition-colors text-sm font-medium leading-normal" href="index.html">Sākums</a>
+<a class="text-white/80 hover:text-white transition-colors text-sm font-medium leading-normal" href="pakalpojumi.html">Pakalpojumi</a>
+<a class="text-white/80 hover:text-white transition-colors text-sm font-medium leading-normal" href="par mums.html">Par Mums</a>
+<a class="text-primary text-sm font-bold leading-normal" href="atsauksmes.html">Atsauksmes</a>
+<a class="text-white/80 hover:text-white transition-colors text-sm font-medium leading-normal" href="kontakti.html">Kontakti</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Sazinies ar mums</span>
+</button>
+</div>
+<!-- Mobile Menu Button -->
+<div class="md:hidden">
+<button class="text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex flex-col gap-10 md:gap-16">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-3 p-4 pt-10 md:pt-16 text-center">
+<div class="flex w-full flex-col items-center gap-3">
+<p class="text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Mūsu Klientu Vērtējums</p>
+<p class="text-white/60 text-base md:text-lg font-normal leading-normal max-w-2xl">
+                                    Skatiet, ko mūsu partneri saka par mūsu darbu tīmekļa izstrādes, sociālo mediju un tērzēšanas robotu risinājumos.
+                                </p>
+</div>
+</div>
+<!-- Testimonials Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+<!-- Testimonial Card 1 -->
+<div class="flex flex-col gap-4 rounded-xl bg-white/5 p-6 border border-white/10">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+</div>
+<p class="text-white/80 text-base font-normal leading-normal flex-grow">"Lieliska komunikācija un fantastisks gala rezultāts. Mūsu jaunā mājaslapa ir tieši tas, ko vēlējāmies!"</p>
+<div class="flex items-center gap-4 mt-2">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Professional headshot of a smiling woman in business attire." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcUIIbHx2yVQMNzAFwzPjXGGY7y3BZ3OrJs26Lv7qX_5XDQVCSh6C_XELdJPqFH5LXxNfAb0J6VKfXH2bKl7BIcTXhteW4GWmstwg_B4gjxhcdWQ7JZMPk7MMzBh6AhbIikvJE7T7mT68U1YoJZhhiwC8erMOTeMpSMZt9Ttf_Blqiny_pzu9tRLkmMJZi1nPSd1oySiXlPM84MREKnNC_JBtgMcXAqQwLJCjd0lx_m-XKq991uDhGy-BM-uPK5OHZ5MJ6kBbCF9E"/>
+<div>
+<p class="text-white text-base font-bold leading-normal">Anna Kalniņa</p>
+<p class="text-white/60 text-sm font-normal leading-normal">CEO, Lielā Būve SIA</p>
+</div>
+</div>
+</div>
+<!-- Testimonial Card 2 -->
+<div class="flex flex-col gap-4 rounded-xl bg-white/5 p-6 border border-white/10">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+</div>
+<p class="text-white/80 text-base font-normal leading-normal flex-grow">"StarterPages komanda palīdzēja mums sasniegt jaunus augstumus sociālajos medijos. Iesaku!"</p>
+<div class="flex items-center gap-4 mt-2">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Professional headshot of a smiling man with short brown hair and a beard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMERhEL0q2MCjbmhm1f6n4hRnK3VCUhraSvymt41K3fITJ7nxxpmZuLMWvLWdnDx-Tap5BFKryHFsVt4lVpdtNfctmVrNhsmlVWy-GX01gdiV41hmkjlAQN4Aku6J2u6BOg31PuKJSu4kWuLU9jNgtGoWwNm7G4VchJoSKeevq9AvHqfvarw72ZcUkvDA0MYpsD-tqg1mhakSh4altfGzC7jYvtsCv919kvAB1D1R2NH4uAhd1oCxPQz-Uh318ioXGiydtPKwUTrs"/>
+<div>
+<p class="text-white text-base font-bold leading-normal">Jānis Bērziņš</p>
+<p class="text-white/60 text-sm font-normal leading-normal">Mārketinga vadītājs, Modes Nams</p>
+</div>
+</div>
+</div>
+<!-- Testimonial Card 3 -->
+<div class="flex flex-col gap-4 rounded-xl bg-white/5 p-6 border border-white/10">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+</div>
+<p class="text-white/80 text-base font-normal leading-normal flex-grow">"Tērzēšanas robots ir neticami efektīvs. Tas ir ietaupījis mums daudz laika un uzlabojis klientu apkalpošanu."</p>
+<div class="flex items-center gap-4 mt-2">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Professional headshot of a man in a suit, looking confidently at the camera." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBnPsn-TJ6lEmJ5ve8nEPJaCb7UEqWyC8O7BhCwUtxaxSYeANUg2cvt1NWrgGp6s9WO2DzloIYUR7JRzY95HCsT4Wc1a2ySjcyCUCSEMh5VpCBgAVv0_MKiKcCb2kBe7oao08oLOtLt5CYmECmxEOIpd6a2aS_sQkXl2Q1qjmn1cgq-o3YlNFhxnvpbgr5iX9bb_4K5dyow97gQ0MNO0Z-AqweCW0MKKCKaTrv0-OWHFiLWP8BqhK-1SX69d_Xoq-qAV8_0az3ync"/>
+<div>
+<p class="text-white text-base font-bold leading-normal">Pēteris Ozols</p>
+<p class="text-white/60 text-sm font-normal leading-normal">Īpašnieks, Garšīgā Kafija</p>
+</div>
+</div>
+</div>
+<!-- Testimonial Card 4 -->
+<div class="flex flex-col gap-4 rounded-xl bg-white/5 p-6 border border-white/10">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+</div>
+<p class="text-white/80 text-base font-normal leading-normal flex-grow">"Profesionāla pieeja no sākuma līdz beigām. Dizains ir moderns un atbilst visām mūsu prasībām."</p>
+<div class="flex items-center gap-4 mt-2">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Headshot of a smiling woman with blonde hair, outdoors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRz0BsABgONjXuHhxvKoKsOdQ627jkm31KqgYEhI1hZdlOxrOHdjFWTiJ6rW6mMKbsDvwi_OWEm8kjmRbjOhwTna775Rcp3HugrQxmnEqHgfw5v8UT5z87GONg8E2vskBEiorUADwxCB23zJ5tvpQhJ43vuhTL-e7TtuFAA0CS_0NKmrw5R1qpdoNnn_snAa81xlarH63KGm-80chodkVpRPZW5kVz067dwanJWr46uVuUpkV1MtBgj2fKVaNbUzwPSQllXaJxac0"/>
+<div>
+<p class="text-white text-base font-bold leading-normal">Līga Egle</p>
+<p class="text-white/60 text-sm font-normal leading-normal">Dibinātāja, Radošā Studija</p>
+</div>
+</div>
+</div>
+<!-- Testimonial Card 5 -->
+<div class="flex flex-col gap-4 rounded-xl bg-white/5 p-6 border border-white/10">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+</div>
+<p class="text-white/80 text-base font-normal leading-normal flex-grow">"Viss tika izdarīts ātri un kvalitatīvi. Lieliska sadarbība un tehniskais atbalsts."</p>
+<div class="flex items-center gap-4 mt-2">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Headshot of a man with a beard and glasses, smiling slightly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdHGbrZcCYb1ctqrC6Kh2JoJCBqGVv4uu3klTHhC0lyh9xSS3xs18rHxeEq6KzMo5hSEvydGWBmc5l1DArq5F52AX1uZ6jItTOwEFtf6cML9a1fQXOFLBGdF_iFl3zARFzI5l5RwOQlR6XlNh8YtIyS8clYZuo47SZhOgQfga28kSoehdNbfo-dmUZN0MIsmNg4x2lmvq1LyS7gxwmWGiTleISWHkvXtWUxHTckJsPr-Y1kgmqQFTLnMEEILEzku9xqEsAHIm33Wo"/>
+<div>
+<p class="text-white text-base font-bold leading-normal">Māris Koks</p>
+<p class="text-white/60 text-sm font-normal leading-normal">Direktors, Ātrā Loģistika</p>
+</div>
+</div>
+</div>
+<!-- Testimonial Card 6 -->
+<div class="flex flex-col gap-4 rounded-xl bg-white/5 p-6 border border-white/10">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+</div>
+<p class="text-white/80 text-base font-normal leading-normal flex-grow">"Mūsu online pierakstu sistēma darbojas nevainojami. Paldies par lielisko darbu!"</p>
+<div class="flex items-center gap-4 mt-2">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Headshot of a professional woman with dark hair, smiling warmly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX-4Uc0I9MIlpMEimx7eyzGyJV1FALUzncKJfMHkCjvaJuY_Oy9JaJGfe7Ri0AEkkQogxTP-iXyDsQv2s_dULtMy_9RTk5VHv-RIwMaTkO4uQWEOBqrQoq86irtx085ewCVBD5hpkQAfEFVMLFref-IChxZUA_jhr0Vz-LH6v_k3VLPxVEQvOreiOazqCch9tLFZGExcVUVw1MV_JQsjt360OtqtDo8R45Z2-Ha7G6x8YNOQ3agLwswiUH9vRtKPMxs3kSb3ya_E8"/>
+<div>
+<p class="text-white text-base font-bold leading-normal">Ieva Liepa</p>
+<p class="text-white/60 text-sm font-normal leading-normal">Vadītāja, Skaistuma Salons</p>
+</div>
+</div>
+</div>
+</div>
+<!-- CTASection -->
+<div class="@container">
+<div class="flex flex-col justify-end gap-6 px-4 py-10 @[480px]:gap-8 @[480px]:px-10 @[480px]:py-20">
+<div class="flex flex-col gap-2 text-center items-center">
+<h1 class="text-white tracking-tight text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-2xl">
+                                        Gatavs kļūt par mūsu nākamo veiksmes stāstu?
+                                    </h1>
+</div>
+<div class="flex flex-1 justify-center">
+<div class="flex justify-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] grow hover:bg-primary/90 transition-colors">
+<span class="truncate">Sazinies ar mums</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col gap-8 px-5 py-10 text-center @container mt-10 border-t border-solid border-white/10">
+<div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-4 @[480px]:flex-row @[480px]:justify-center">
+<a class="text-white/60 hover:text-white transition-colors text-base font-normal leading-normal" href="#">Pakalpojumi</a>
+<a class="text-white/60 hover:text-white transition-colors text-base font-normal leading-normal" href="#">Par Mums</a>
+<a class="text-white/60 hover:text-white transition-colors text-base font-normal leading-normal" href="#">Atsauksmes</a>
+<a class="text-white/60 hover:text-white transition-colors text-base font-normal leading-normal" href="#">Kontakti</a>
+<a class="text-white/60 hover:text-white transition-colors text-base font-normal leading-normal" href="#">Privātuma politika</a>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-white/60 hover:text-white transition-colors" href="#">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-white/60 hover:text-white transition-colors" href="#">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+</a>
+<a class="text-white/60 hover:text-white transition-colors" href="#">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 0 1 1.772 1.153 4.902 4.902 0 0 1 1.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 0 1-1.153 1.772 4.902 4.902 0 0 1-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.012-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 0 1-1.772-1.153 4.902 4.902 0 0 1-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 0 1 1.153-1.772A4.902 4.902 0 0 1 6.08 2.525c.636-.247 1.363-.416 2.427-.465C9.53 2.013 9.884 2 12.315 2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm5.857-10.809a1.25 1.25 0 1 1-2.5 0 1.25 1.25 0 0 1 2.5 0z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+<p class="text-white/60 text-sm font-normal leading-normal">© 2024 StarterPages.lv. Visas tiesības aizsargātas.</p>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>

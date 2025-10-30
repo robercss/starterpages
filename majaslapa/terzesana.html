@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="lv"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tērzēšanas Roboti - StarterPages</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-300">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center">
+<div class="layout-content-container flex w-full max-w-[960px] flex-col">
+<!-- TopNavBar -->
+<header class="flex w-full items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-4 sm:px-10 py-3 sticky top-0 z-50 bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center gap-4 text-white">
+<div class="size-4 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">StarterPages</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="index.html">Sākums</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="pakalpojumi.html">Pakalpojumi</a>
+<a class="text-primary text-sm font-bold leading-normal" href="terzesana.html">Tērzēšanas roboti</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="par mums.html">Par mums</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Sazināties</span>
+</button>
+</div>
+</header>
+<main class="flex-1">
+<!-- HeroSection -->
+<div class="w-full @container">
+<div class="p-0 @[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 items-start justify-center text-center px-4 py-10 @[480px]:px-10 @[480px]:rounded-xl items-center" data-alt="Abstract technological background with flowing blue lines and geometric shapes." style="background-image: linear-gradient(rgba(16, 28, 34, 0.8) 0%, rgba(16, 28, 34, 0.95) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAUdwgRJnE5Rnl51RkuohW4f6Gk22Q49itI3k2rXQWTCdazpGeZC9VzaZxEE-HZ9NkYk7Gfjb1PQbQTbQqMdWAS5SPwtSQ0jgIT2obxTW5CiYWXteoT3qsqxZFRQ165JgkEjDPiBI2YjEDEDDH0UbxIkMEm3jUzJMpw-T0dmA06qp96FbE8tfJWFvKeciE0whRWAjEbaz9lbQ7w7bMzrA5W5RG4CoQ3_jDa5H-CAaJhP26RgdYUDxUwzD3wNyEIlzbHVpK58Hrhafw');">
+<div class="flex flex-col gap-4 text-center items-center max-w-3xl">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                            Automatizējiet savu klientu apkalpošanu ar Tērzēšanas Robotiem
+                                        </h1>
+<h2 class="text-gray-300 text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal">
+                                            Mūsu inteliģentie tērzēšanas roboti pārveidos jūsu biznesa komunikāciju, nodrošinot tūlītēju atbalstu un palielinot efektivitāti.
+                                        </h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Sazināties ar mums</span>
+</button>
+</div>
+</div>
+</div>
+<!-- FeatureSection: What is a Chatbot? -->
+<div class="flex flex-col md:flex-row gap-10 px-4 py-16 @container items-center">
+<div class="flex flex-col gap-4 w-full md:w-1/2">
+<h2 class="text-white tracking-light text-3xl font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                    Kas ir Tērzēšanas Robots?
+                                </h2>
+<p class="text-gray-300 text-base font-normal leading-relaxed">
+                                    Tērzēšanas robots ir datorprogramma, kas izstrādāta, lai simulētu cilvēka sarunu, izmantojot tekstu vai balsi. Tas ļauj lietotājiem mijiedarboties ar digitālajām ierīcēm tā, it kā viņi sazinātos ar reālu personu, nodrošinot atbildes uz jautājumiem, veicot uzdevumus un piedāvājot personalizētu palīdzību 24/7.
+                                </p>
+</div>
+<div class="w-full md:w-1/2 flex items-center justify-center">
+<div class="w-full max-w-sm bg-center bg-no-repeat aspect-square bg-contain" data-alt="Stylized illustration of a chat interface with bot and user bubbles." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCRrpYtr2M77WQObKRY0JfwwnJ-BRd4Zy-5Zu6DJI1jtcuVrTwbT5CQl_xJdqVFmezVegypGRSqWyfycyNGgKkk4O6eyn19eM5TUchSewSPE7fCn3tauaeTHaKBUEMZ-4MPUzT7UkwHNITd5vBOU-zd6EdxP6lOeH9zC7pDS3uQX-V13V6O1s6rHpLP69-DBWclAIGgnIAUSMTRvmlEYru5RTcuTAaJBpFB0ivxF0dMSZLd2V9fSmZ1BXBlR8vDa80i6I_BFggWH84');"></div>
+</div>
+</div>
+<!-- SectionHeader -->
+<div class="px-4 pb-3 pt-5">
+<h2 class="text-white text-center text-3xl font-bold leading-tight tracking-[-0.015em] @[480px]:text-4xl">Kāpēc Jūsu Biznesam ir Nepieciešams Čatbots?</h2>
+</div>
+<!-- TextGrid: Benefits -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 p-4">
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-[#192b33]/50 p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">schedule</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-lg font-bold leading-tight">24/7 Pieejamība</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Sniedziet atbalstu klientiem jebkurā diennakts laikā, pat ārpus darba laika.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-[#192b33]/50 p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">savings</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-lg font-bold leading-tight">Izmaksu Efektivitāte</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Samaziniet klientu apkalpošanas izmaksas, automatizējot biežāk uzdotos jautājumus.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-[#192b33]/50 p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">groups</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-lg font-bold leading-tight">Potenciālo Klientu Piesaiste</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Automātiski identificējiet un kvalificējiet jaunus klientus jūsu mājaslapā.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-[#192b33]/50 p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">sentiment_satisfied</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-lg font-bold leading-tight">Klientu Apmierinātība</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Nodrošiniet ātras un precīzas atbildes, uzlabojot klientu pieredzi.</p>
+</div>
+</div>
+</div>
+<!-- How it works Stepper -->
+<div class="px-4 py-16">
+<div class="text-center pb-12">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] @[480px]:text-4xl">Mūsu Izstrādes Process</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary text-white font-bold text-xl">1</div>
+<h3 class="text-white text-lg font-bold">Konsultācija</h3>
+<p class="text-gray-400 text-sm">Iedziļināmies jūsu biznesa mērķos un vajadzībās, lai definētu stratēģiju.</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary text-white font-bold text-xl">2</div>
+<h3 class="text-white text-lg font-bold">Izstrāde</h3>
+<p class="text-gray-400 text-sm">Mūsu komanda izstrādā un pielāgo tērzēšanas robotu atbilstoši jūsu specifikācijām.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary text-white font-bold text-xl">3</div>
+<h3 class="text-white text-lg font-bold">Integrācija</h3>
+<p class="text-gray-400 text-sm">Integrējam robotu jūsu mājaslapā, sociālo tīklu platformās vai citur.</p>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center text-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary text-white font-bold text-xl">4</div>
+<h3 class="text-white text-lg font-bold">Atbalsts</h3>
+<p class="text-gray-400 text-sm">Nodrošinām nepārtrauktu tehnisko atbalstu un optimizāciju.</p>
+</div>
+</div>
+</div>
+<!-- FAQ Section -->
+<div class="px-4 py-16">
+<div class="text-center pb-12">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] @[480px]:text-4xl">Biežāk Uzdotie Jautājumi</h2>
+</div>
+<div class="mx-auto max-w-3xl flex flex-col gap-4">
+<details class="group rounded-xl border border-white/10 bg-[#192b33]/50 p-4 cursor-pointer">
+<summary class="flex items-center justify-between font-bold text-white text-lg list-none">
+                                        Cik maksā čatbota izstrāde?
+                                        <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-gray-400 mt-4">Cena ir atkarīga no funkcionalitātes sarežģītības un integrāciju skaita. Sazinieties ar mums, lai saņemtu personalizētu piedāvājumu.</p>
+</details>
+<details class="group rounded-xl border border-white/10 bg-[#192b33]/50 p-4 cursor-pointer">
+<summary class="flex items-center justify-between font-bold text-white text-lg list-none">
+                                        Cik ilgu laiku aizņem process?
+                                        <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-gray-400 mt-4">Vienkārša čatbota izstrāde var aizņemt no 1 līdz 2 nedēļām, savukārt sarežģītāki risinājumi var prasīt ilgāku laiku.</p>
+</details>
+<details class="group rounded-xl border border-white/10 bg-[#192b33]/50 p-4 cursor-pointer">
+<summary class="flex items-center justify-between font-bold text-white text-lg list-none">
+                                        Vai čatbotu var integrēt ar manu CRM sistēmu?
+                                        <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-gray-400 mt-4">Jā, mēs piedāvājam integrācijas ar populārākajām CRM un citām biznesa vadības sistēmām, lai nodrošinātu vienotu datu plūsmu.</p>
+</details>
+</div>
+</div>
+<!-- Final CTA Section -->
+<div class="px-4 py-16">
+<div class="rounded-xl bg-[#192b33]/50 p-8 md:p-12 text-center flex flex-col items-center gap-6 border border-white/10">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] @[480px]:text-4xl">Gatavi Spert Nākamo Soli?</h2>
+<p class="text-gray-300 max-w-xl">Uzziniet, kā tērzēšanas robots var palīdzēt jūsu biznesam augt. Piesakieties bezmaksas konsultācijai, un mēs sagatavosim jums pielāgotu risinājumu.</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Pieteikt konsultāciju</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="lv"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>StarterPages - Projekta Nosaukums 1</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-300">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-50 flex items-center justify-center border-b border-solid border-white/10 bg-background-dark/80 px-4 py-3 backdrop-blur-lg sm:px-10">
+<div class="flex w-full max-w-6xl items-center justify-between">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">StarterPages</h2>
+</div>
+<div class="hidden items-center gap-8 md:flex">
+<a class="text-white text-sm font-medium leading-normal" href="index.html">Sākums</a>
+<a class="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" href="pakalpojumi.html">Pakalpojumi</a>
+<a class="text-white text-sm font-medium leading-normal" href="darbi.html">Portfolio</a>
+<a class="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" href="kontakti.html">Kontakti</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Sazināties</span>
+</button>
+</div>
+</header>
+<main class="flex w-full flex-col items-center">
+<div class="w-full max-w-5xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-24">
+<div class="flex min-h-[60vh] flex-col items-center justify-center gap-6 rounded-xl bg-cover bg-center bg-no-repeat p-6 text-center sm:p-10" data-alt="Abstract background image of the project's user interface." style='background-image: linear-gradient(rgba(16, 28, 34, 0.6) 0%, rgba(16, 28, 34, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFQ0MttNueUFEWbiFB8hIH6VlMfCDKShAzXaY-APFLgHeBwx941_x5xl7x-By5-DhFTu4veHLEx-ixvBSTMfqfuWUmV_N0MXCEbVvbwHh7vUJ13LQAyQbVRqOGpUVEZ2VV2DiUZgP2zxC-dINqM00MPrPVcuFA0dwK0z0B0od7m0K-_FTDUEXFf3EZ8olCBRwvC9CfoQ9V5MqUlPcH6yt1_uZWetTO6O0oCOJpLGGnNvSquJlCwsa1jC9-IPzsi5gF8qKIhpu3j7E");'>
+<div class="flex flex-col gap-4">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] sm:text-5xl md:text-6xl">Projekta Nosaukums 1</h1>
+<h2 class="text-white/80 text-base font-normal leading-normal sm:text-lg">Mājas lapa mazam uzņēmumam, kas piedāvā unikālus risinājumus. Klients: Vārds Uzvārds. Pakalpojumi: Web Lapa, Sociālie Tīkli.</h2>
+</div>
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors" href="#">
+<span class="truncate">Apskatīt lapu</span>
+</a>
+</div>
+<div class="mt-16 space-y-16 lg:mt-24 lg:space-y-24">
+<section>
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] mb-4">Projekta Pārskats</h2>
+<p class="text-white/80 text-base font-normal leading-relaxed">Šajā sadaļā ir īss projekta kopsavilkums, aprakstot klienta galveno mērķi un sniegtos pakalpojumus, piemēram, mājas lapas izstrādi un tērzēšanas robota integrāciju, lai uzlabotu klientu apkalpošanu. Mūsu mērķis bija radīt modernu, atsaucīgu un lietotājam draudzīgu platformu, kas atspoguļo klienta zīmola vērtības un piesaista jaunus klientus.</p>
+</section>
+<section class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<img alt="Desktop mockup of the website homepage" class="aspect-video w-full rounded-lg object-cover lg:col-span-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTiVBNqvcpfJ7eK8MaBT2CafzZRn863eFBtpQEBJBX1PqgJJ17yHCzNXSDLLsEbThMIWtCI3qoL-mrkB1N7iFOhjkDhZZmUi5MvoQ_J8IRn1vt9AiO5cS90pDlpKDYX1bNIKaauWZIhnovKtM-tw4HeGJT70OJUzD_e8D3-BB1ik2DLimz_48vHb0lgdpZSTWmdhSnkmJLLA7fUyy4sxHoJjEV-EzKR7jRS-8jr6VPcbkEBdt-yomWtp3GCHov04fWTGLX-cWu0q0"/>
+<img alt="Close-up of a UI element on the website" class="aspect-video w-full rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2yOLLkarKDwd4KntIp7EW6k6Cd9U1G8qyQGRuBoPdPPseWjIr9m5h4kJxVW4wiX89ucx0v1USMsznZnq3e0-bokHBKsarLiCc2c6Y3peaukCttHwxcAjM2r4Z8OdQNYU6lHOrSVQEmt6hPfMoa3Fsoyif0z8XNpV51nfwA8Y_XezR2FLK0iLpBkPYjLFNGqEN83EeV08oqZIVLIEk1Y0uHYqD2sOsB3RfdD1Ee3sfDtmvk2FGSry7oicW2eKHcsr71EPUllotdWw"/>
+<img alt="Mobile responsive view of the website" class="aspect-video w-full rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0N9XTdv7h6qQERZpfa7pvvXHnsiZhUviTixhOPf6xKanm6VSLYyB9SiI3i7Sdx56m9PIkLTPmBHc4IHMXCx6UspSOadT-WMUH22O6Ldwvv8g8Gkoa2cF7MF-1N2NAgB8Z8sNKz3yR7DS3QXISKy8FkQ75hz6XMQA0lRz3LOCM0Q1Jhm6SF3vye9V3qoUdRYp6THLn25vOfgWzYWxIOIXXzflxJQZGbGW0xS8k5CMs0vM2vz2Uo8CDefL4Rdwe4A3J88T6YCr0pkc"/>
+<img alt="Social media graphics created for the client" class="aspect-video w-full rounded-lg object-cover sm:col-span-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCslGnimYfFjJ7uTd01kxzY0hmOHGi5Z35VpXGMutqtfhEzjNVkUhg2itDXCRWo5bOK7DUB_XxeolVfkSKTVUvsd5qXAaXHoq0wjLYN6XU0_Zi0ldfiDhNr5vh1c94zkaiadrPgwUg9IxbOESGwg4BZwlKwruhpN9m9tMCsgKs6NcjvJR6VprkNpRJoC-dmklAYfeAvnO1PF9WiDIdXhdMoNYUiPqKtZ1VeY81WAjcFv6jxQuShfyVXcdtgydZEHVfaXfLNvn54NIo"/>
+</section>
+<section class="grid grid-cols-1 gap-12 md:grid-cols-2">
+<div>
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] mb-4">Izaicinājums</h2>
+<p class="text-white/80 text-base font-normal leading-relaxed">Klients saskārās ar novecojušu tīmekļa vietni, kas nebija optimizēta mobilajām ierīcēm un neatspoguļoja zīmola kvalitāti. Tas radīja zemu apmeklētāju iesaisti, augstu atlēcienu līmeni un vāju klātbūtni sociālajos medijos, kas kavēja biznesa izaugsmi digitālajā vidē.</p>
+</div>
+<div>
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] mb-4">Risinājums</h2>
+<p class="text-white/80 text-base font-normal leading-relaxed">Mēs izstrādājām pilnībā jaunu, responsīvu mājas lapu, izmantojot modernas tehnoloģijas un uz lietotāju orientētu dizainu. Integrējām chatbotu ātrākai klientu apkalpošanai un izveidojām saskaņotu sociālo tīklu stratēģiju, lai palielinātu zīmola atpazīstamību un piesaistītu mērķauditoriju.</p>
+</div>
+</section>
+<section class="rounded-xl bg-white/5 p-8 sm:p-12">
+<h2 class="text-white text-center text-3xl font-bold leading-tight tracking-[-0.015em] mb-8">Rezultāti</h2>
+<div class="grid grid-cols-1 gap-8 sm:grid-cols-3">
+<div class="flex flex-col items-center gap-2 text-center">
+<span class="text-primary text-5xl font-black">+40%</span>
+<p class="text-white/80">Apmeklētāju Iesaiste</p>
+</div>
+<div class="flex flex-col items-center gap-2 text-center">
+<span class="text-primary text-5xl font-black">-25%</span>
+<p class="text-white/80">Atlēcienu Līmenis</p>
+</div>
+<div class="flex flex-col items-center gap-2 text-center">
+<span class="text-primary text-5xl font-black">+500</span>
+<p class="text-white/80">Jauni Sekotāji</p>
+</div>
+</div>
+</section>
+<section>
+<div class="mx-auto max-w-3xl rounded-xl bg-white/5 p-8 text-center">
+<p class="text-xl italic text-white">"Sadarbība ar StarterPages bija lieliska. Viņi pārvērta mūsu vīziju par realitāti, radot mājas lapu, kas ne tikai izskatās fantastiski, bet arī sniedz reālus biznesa rezultātus."</p>
+<div class="mt-6">
+<p class="font-bold text-white">Vārds Uzvārds</p>
+<p class="text-sm text-white/60">Uzņēmuma Vadītājs</p>
+</div>
+</div>
+</section>
+<section class="flex items-center justify-between rounded-xl bg-primary/20 p-8 sm:p-12">
+<div class="flex-1">
+<h3 class="text-2xl sm:text-3xl font-bold text-white">Gatavs uzsākt savu projektu?</h3>
+<p class="text-white/80 mt-2">Pārveidosim jūsu idejas par digitālu veiksmes stāstu.</p>
+</div>
+<a class="flex-shrink-0 ml-4 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-white hover:text-primary transition-colors" href="#">
+<span class="truncate">Apspriedīsim Jūsu Ideju</span>
+</a>
+</section>
+<nav class="flex justify-between border-t border-white/10 pt-8">
+<a class="flex items-center gap-2 text-white/80 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+<span>Iepriekšējais Projekts</span>
+</a>
+<a class="flex items-center gap-2 text-white/80 hover:text-white transition-colors" href="#">
+<span>Nākamais Projekts</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</nav>
+</div>
+</div>
+</main>
+<footer class="mt-auto w-full border-t border-solid border-white/10 bg-background-dark">
+<div class="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+<p class="text-sm text-white/60">© 2024 StarterPages.lv. Visas tiesības aizsargātas.</p>
+<div class="flex gap-6">
+<a class="text-white/60 hover:text-white transition-colors" href="#">Pakalpojumi</a>
+<a class="text-white/60 hover:text-white transition-colors" href="#">Portfolio</a>
+<a class="text-white/60 hover:text-white transition-colors" href="#">Kontakti</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
